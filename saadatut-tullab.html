@@ -1,285 +1,372 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="wo">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jàngu Nahwu : 20 Baat yu am solo</title>
-    <!-- Font Awesome ngir icône bitoo dellu gannaaw bi ak haut-parleur bi -->
-    <link rel="stylesheet" href="https://cloudflare.com">
-    <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f7f9fa;
-            margin: 0;
-            padding: 15px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        /* Buntu kaw (Header) */
-        .top-bar {
-            display: flex;
-            align-items: center;
-            width: 100%;
-            max-width: 600px;
-            margin-bottom: 10px;
-        }
-
-        .back-btn {
-            background: #1c1c3a;
-            color: white;
-            border: none;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            font-size: 16px;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-decoration: none;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-
-        .back-btn:active {
-            background: #00ffcc;
-            color: #1c1c3a;
-        }
-
-        .app-name {
-            color: #1c1c3a;
-            font-size: 22px;
-            font-weight: bold;
-            text-transform: uppercase;
-            flex-grow: 1;
-            text-align: center;
-            margin-right: 40px;
-        }
-
-        .header-title {
-            color: #1c1c3a;
-            font-size: 24px;
-            font-weight: bold;
-            margin: 15px 0 25px 0;
-            text-align: center;
-            max-width: 400px;
-            line-height: 1.3;
-        }
-
-        /* Grid container bi yor 20 kàrd yi (2 colonnes) */
-        .grid-container {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 15px;
-            width: 100%;
-            max-width: 600px;
-            margin-bottom: 30px;
-        }
-
-        .lecon-card {
-            background: white;
-            border-radius: 15px;
-            padding: 20px 15px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
-            text-align: center;
-            border: 1px solid #eef2f5;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            align-items: center;
-            min-height: 165px;
-        }
-
-        .mbind-ar {
-            font-size: 22px;
-            color: #1c1c3a;
-            font-weight: bold;
-            margin: 0 0 5px 0;
-            direction: rtl;
-        }
-
-        .mbind-phonetic {
-            font-size: 13px;
-            color: #666;
-            margin: 0 0 8px 0;
-            font-style: italic;
-        }
-
-        .mbind-wo {
-            font-size: 15px;
-            color: #1c1c3a;
-            font-weight: 500;
-            margin: 5px 0 0 0;
-        }
-
-        /* Buntu bitoo audio yi */
-        .btn-group {
-            display: flex;
-            gap: 12px;
-            margin-top: 15px;
-        }
-
-        /* Bitoo haut-parleur bu buloo */
-        .speaker-btn {
-            background: none;
-            border: none;
-            color: #5c85d6; /* Buloo bu rafet ba */
-            font-size: 16px;
-            cursor: pointer;
-            padding: 5px;
-            transition: 0.2s;
-            display: flex;
-            align-items: center;
-            gap: 4px;
-            font-weight: bold;
-        }
-
-        .speaker-btn:active {
-            color: #1c1c3a;
-            transform: scale(1.1);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sa'aadatut-Tullaab — Njàngum Nahwu ci Wolof</title>
+  <link rel="stylesheet" href="https://cloudflare.com">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f9;
+      color: #1c1c3a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 15px;
+      min-height: 100vh;
+    }
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 650px;
+      margin-bottom: 12px;
+    }
+    .back-btn {
+      background-color: #1c1c3a;
+      color: #ffffff;
+      border: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      font-size: 16px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+    .back-btn:active {
+      background-color: #00d4aa;
+      color: #1c1c3a;
+    }
+    .app-name {
+      font-size: 20px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-align: center;
+      flex-grow: 1;
+    }
+    .hero-box {
+      background: linear-gradient(135deg, #1c1c3a, #2d325a);
+      color: #ffffff;
+      width: 100%;
+      max-width: 650px;
+      border-radius: 16px;
+      padding: 18px;
+      text-align: center;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 12px rgba(28, 28, 58, 0.15);
+    }
+    .hero-box h1 {
+      font-size: 20px;
+      margin-bottom: 6px;
+      color: #00ffcc;
+    }
+    .hero-box p {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+    .tabs {
+      display: flex;
+      gap: 10px;
+      width: 100%;
+      max-width: 650px;
+      margin-bottom: 16px;
+    }
+    .tab-btn {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      background-color: #e2e6f0;
+      color: #1c1c3a;
+      transition: 0.2s;
+    }
+    .tab-btn.active {
+      background-color: #1c1c3a;
+      color: #00ffcc;
+    }
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      width: 100%;
+      max-width: 650px;
+      margin-bottom: 30px;
+    }
+    @media (max-width: 480px) {
+      .grid-container {
+        grid-template-columns: 1fr;
+      }
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+      border-left: 5px solid #1c1c3a;
+      cursor: pointer;
+      transition: transform 0.15s;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-left-color: #00c49a;
+    }
+    .card-num {
+      font-size: 12px;
+      font-weight: 700;
+      color: #009e7d;
+      text-transform: uppercase;
+    }
+    .card-ar {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 6px 0 4px;
+      direction: rtl;
+      text-align: right;
+      color: #1c1c3a;
+    }
+    .card-wo {
+      font-size: 15px;
+      font-weight: 600;
+      color: #444;
+    }
+    /* Modal Leeral Njàng */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      justify-content: center;
+      align-items: center;
+      padding: 15px;
+      z-index: 1000;
+    }
+    .modal-content {
+      background: #ffffff;
+      width: 100%;
+      max-width: 550px;
+      border-radius: 18px;
+      padding: 20px;
+      max-height: 85vh;
+      overflow-y: auto;
+      position: relative;
+    }
+    .close-btn {
+      position: absolute;
+      top: 14px; right: 16px;
+      font-size: 22px;
+      cursor: pointer;
+      color: #1c1c3a;
+      background: none;
+      border: none;
+    }
+    .modal-ar-title {
+      font-size: 24px;
+      font-weight: 700;
+      direction: rtl;
+      text-align: right;
+      color: #1c1c3a;
+      margin-top: 10px;
+    }
+    .modal-wo-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #009e7d;
+      margin-bottom: 12px;
+    }
+    .rule-box {
+      background: #f0f4ff;
+      padding: 12px;
+      border-radius: 10px;
+      font-size: 15px;
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+    .example-item {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+    .example-ar {
+      font-size: 20px;
+      font-weight: 700;
+      direction: rtl;
+      text-align: right;
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .speak-btn {
+      background: #1c1c3a;
+      color: #00ffcc;
+      border: none;
+      border-radius: 8px;
+      padding: 6px 10px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .example-wo {
+      font-size: 14px;
+      color: #333;
+      line-height: 1.4;
+    }
+    /* Quiz Section */
+    .quiz-box {
+      display: none;
+      background: #ffffff;
+      width: 100%;
+      max-width: 650px;
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    }
+    .quiz-q {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .quiz-ar {
+      font-size: 24px;
+      font-weight: 700;
+      direction: rtl;
+      text-align: center;
+      background: #f4f6f9;
+      padding: 14px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+    }
+    .opt-btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 10px;
+      border: 2px solid #e2e6f0;
+      border-radius: 10px;
+      background: #ffffff;
+      font-size: 17px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+    }
+    .opt-btn.correct {
+      background: #d1fae5;
+      border-color: #10b981;
+      color: #065f46;
+    }
+    .opt-btn.wrong {
+      background: #fee2e2;
+      border-color: #ef4444;
+      color: #991b1b;
+    }
+    .quiz-feedback {
+      font-size: 15px;
+      font-weight: 600;
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 8px;
+    }
+    .next-btn {
+      margin-top: 12px;
+      width: 100%;
+      padding: 12px;
+      background: #1c1c3a;
+      color: #00ffcc;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+  </style>
 </head>
 <body>
 
-    <!-- Bitoo dellu gannaaw ak tiitmar bi -->
-    <div class="top-bar">
-        <a href="javascript:history.back()" class="back-btn">
-            <i class="fas fa-arrow-left"></i>
-        </a>
-        <div class="app-name">jàngale</div>
+  <div class="top-bar">
+    <a href="index.html" class="back-btn" title="Dellu"><i class="fas fa-arrow-left"></i></a>
+    <div class="app-name">Sa'aadatut-Tullaab</div>
+    <div style="width:40px;"></div>
+  </div>
+
+  <div class="hero-box">
+    <h1><i class="fas fa-book-open"></i> Njàngum Nahwu ci Wolof</h1>
+    <p>Tëralinu làkku Araab bu leer nàññ (14 Njàng + Nattu)</p>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" id="btn-lessons" onclick="switchTab('lessons')">
+      <i class="fas fa-list"></i> 14 Njàng yi
+    </button>
+    <button class="tab-btn" id="btn-quiz" onclick="switchTab('quiz')">
+      <i class="fas fa-check-circle"></i> Nattu (Quiz)
+    </button>
+  </div>
+
+  <!-- Grilles des 14 leçons -->
+  <div class="grid-container" id="lessons-grid"></div>
+
+  <!-- Section Quiz -->
+  <div class="quiz-box" id="quiz-section">
+    <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-weight:700; color:#009e7d;">
+      <span id="q-progress">Laaj 1 / 8</span>
+      <span id="q-score">Pwen: 0</span>
     </div>
-    
-    <div class="header-title">Tàmbali Nahwu : 20 Baat yu am solo</div>
+    <div class="quiz-q" id="q-text"></div>
+    <div class="quiz-ar" id="q-ar"></div>
+    <div id="q-options"></div>
+    <div class="quiz-feedback" id="q-feedback"></div>
+    <button class="next-btn" id="next-btn" style="display:none;" onclick="nextQuestion()">Laaj bi ci topp <i class="fas fa-arrow-right"></i></button>
+  </div>
 
-    <!-- Grid bi am 20 kàrd yu fees yi -->
-    <div class="grid-container">
+  <!-- Modal détail leçon -->
+  <div class="modal" id="lesson-modal" onclick="closeModal(event)">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <button class="close-btn" onclick="document.getElementById('lesson-modal').style.display='none'"><i class="fas fa-times"></i></button>
+      <div class="modal-ar-title" id="m-ar"></div>
+      <div class="modal-wo-title" id="m-wo"></div>
+      <div class="rule-box" id="m-rule"></div>
+      <div id="m-examples"></div>
+    </div>
+  </div>
 
-        <!-- 1 -->
-        <div class="lecon-card">
-            <div>
-                <p id="ar-1" class="mbind-ar">اَلنَّحْوُ</p>
-                <p class="mbind-phonetic">(An-Nahwu)</p>
-                <p id="wo-1" class="mbind-wo">Tëggi kàddu</p>
-            </div>
-            <div class="btn-group">
-                <button class="speaker-btn" onclick="liral('ar-1', 'ar')"><i class="fas fa-volume-up"></i> Ar</button>
-                <button class="speaker-btn" onclick="liral('wo-1', 'wo')"><i class="fas fa-volume-up"></i> Wo</button>
-            </div>
-        </div>
-
-        <!-- 2 -->
-        <div class="lecon-card">
-            <div>
-                <p id="ar-2" class="mbind-ar">اَلْكَلَامُ</p>
-                <p class="mbind-phonetic">(Al-Kalâmu)</p>
-                <p id="wo-2" class="mbind-wo">Kàddu gu mat</p>
-            </div>
-            <div class="btn-group">
-                <button class="speaker-btn" onclick="liral('ar-2', 'ar')"><i class="fas fa-volume-up"></i> Ar</button>
-                <button class="speaker-btn" onclick="liral('wo-2', 'wo')"><i class="fas fa-volume-up"></i> Wo</button>
-            </div>
-        </div>
-
-        <!-- 3 -->
-        <div class="lecon-card">
-            <div>
-                <p id="ar-3" class="mbind-ar">اَلِاسْمُ</p>
-                <p class="mbind-phonetic">(Al-Ismu)</p>
-                <p id="wo-3" class="mbind-wo">Tur</p>
-            </div>
-            <div class="btn-group">
-                <button class="speaker-btn" onclick="liral('ar-3', 'ar')"><i class="fas fa-volume-up"></i> Ar</button>
-                <button class="speaker-btn" onclick="liral('wo-3', 'wo')"><i class="fas fa-volume-up"></i> Wo</button>
-            </div>
-        </div>
-
-        <!-- 4 -->
-        <div class="lecon-card">
-            <div>
-                <p id="ar-4" class="mbind-ar">اَلْفِعْلُ</p>
-                <p class="mbind-phonetic">(Al-Fi'lu)</p>
-                <p id="wo-4" class="mbind-wo">Jëf</p>
-            </div>
-            <div class="btn-group">
-                <button class="speaker-btn" onclick="liral('ar-4', 'ar')"><i class="fas fa-volume-up"></i> Ar</button>
-                <button class="speaker-btn" onclick="liral('wo-4', 'wo')"><i class="fas fa-volume-up"></i> Wo</button>
-            </div>
-        </div>
-
-        <!-- 5 -->
-        <div class="lecon-card">
-            <div>
-                <p id="ar-5" class="mbind-ar">اَلْحَرْfُ</p>
-                <p class="mbind-phonetic">(Al-Harfu)</p>
-                <p id="wo-5" class="mbind-wo">Baat bu ndaw</p>
-            </div>
-            <div class="btn-group">
-                <button class="speaker-btn" onclick="liral('ar-5', 'ar')"><i class="fas fa-volume-up"></i> Ar</button>
-                <button class="speaker-btn" onclick="liral('wo-5', 'wo')"><i class="fas fa-volume-up"></i> Wo</button>
-            </div>
-        </div>
-
-        <!-- 6 -->
-        <div class="lecon-card">
-            <div>
-                <p id="ar-6" class="mbind-ar">اَلْمُرَكَّبُ</p>
-                <p class="mbind-phonetic">(Al-Murakkabu)</p>
-                <p id="wo-6" class="mbind-wo">Li ñu tëgg mboole</p>
-            </div>
-            <div class="btn-group">
-                <button class="speaker-btn" onclick="liral('ar-6', 'ar')"><i class="fas fa-volume-up"></i> Ar</button>
-                <button class="speaker-btn" onclick="liral('wo-6', 'wo')"><i class="fas fa-volume-up"></i> Wo</button>
-            </div>
-        </div>
-
-        <!-- 7 -->
-        <div class="lecon-card">
-            <div>
-                <p id="ar-7" class="mbind-ar">اَلْمُفِيدُ</p>
-                <p class="mbind-phonetic">(Al-Mufîdu)</p>
-                <p id="wo-7" class="mbind-wo">Li am solo</p>
-            </div>
-            <div class="btn-group">
-                <button class="speaker-btn" onclick="liral('ar-7', 'ar')"><i class="fas fa-volume-up"></i> Ar</button>
-                <button class="speaker-btn" onclick="liral('wo-7', 'wo')"><i class="fas fa-volume-up"></i> Wo</button>
-            </div>
-        </div>
-
-        <!-- 8 -->
-        <div class="lecon-card">
-            <div>
-                <p id="ar-8" class="mbind-ar">اَلْوَضْعُ</p>
-                <p class="mbind-phonetic">(Al-Wadh'u)</p>
-                <p id="wo-8" class="mbind-wo">Tëggu lamiñ</p>
-            </div>
-            <div class="btn-group">
-                <button class="speaker-btn" onclick="liral('ar-8', 'ar')"><i class="fas fa-volume-up"></i> Ar</button>
-                <button class="speaker-btn" onclick="liral('wo-8', 'wo')"><i class="fas fa-volume-up"></i> Wo</button>
-            </div>
-        </div>
-
-        <!-- 9 -->
-        <div class="lecon-card">
-            <div>
-                <p id="ar-9" class="mbind-ar">اَلْجُمْلَةُ</p>
-                <p class="mbind-phonetic">(Al-Jumlatu)</p>
-                <p id="wo-9" class="mbind-wo">Kàddu gu mboole</p>
-            </div>
-            <div class="btn-group">
-                <button class="speaker-btn" onclick="liral('ar-9', 'ar')"><i class="fas fa-volume-up"></i> Ar</button>
-                <button class="speaker-btn" onclick="liral('wo-9', 'wo')"><i class="fas fa-volume-up"></i> Wo</button>
-            </div>
-        </div>
-
-        <!-- 10 -->
-        <div class="lecon-card">
-            <div>
-                <p id="ar-10" class="mbind-ar">اَللَّفْظُ</p>
-                <p class="mbind-phonetic">(Al-Lafzhu)</p>
-                <p id="wo-10" class="mbind-wo">Baat bi génn lamiñ</p>
-            </div>
-            <div class="btn-group">
-                <button class="speaker-btn" onclick="liral('ar-10', 'ar')"><i class="fas fa-volume-up"></i> Ar</button>
-                <button class="speaker-btn" onclick="liral('wo-10', 'wo')"><i class="fas fa-volume-up"></i> Wo</button>
+  <script>
+    const lessons = [
+      {
+        num: "Njàng 1",
+        ar: "أَقْسَامُ الْكَلَامِ",
+        wo: "3 Xeeti Baat yi (Ism, Fi'l, Harf)",
+        rule: "Ci làkku Araab, bépp baat bokk na ci benn ci 3 mbooloo yii: <b>1. Ism (Tur)</b>: dafay nangu الـ walla Tanween. <b>2. Fi'l (Jëf)</b>: dafay wone jëf ci jamono (Maad, Mudaari', Amr). <b>3. Harf (Baat bu boole)</b>: amul maanaa bu mat mu nekk moom kenn.",
+        examples: [
+          { ar: "كِتَابٌ / الْمَسْجِدُ", wo: "Ism (Tur): Téere / Jàkka ji (am na Tanween walla الـ)." },
+          { ar: "كَتَبَ / يَكْتُبُ / اُكْتُبْ", wo: "Fi'l (Jëf): Bind na (Maad) / Mu ngi bind (Mudaari') / Bindal (Amr)." },
+          { ar: "فِي / مِنْ / إِلَى / عَلَى", wo: "Harf: Ci biir / Jóge ci / Jëm ci / Ci kow." }
+        ]
+      },
+      {
+        num: "Njàng 2",
+        ar: "الْمُبْتَدَأُ وَالْخَبَرُ",
+        wo: "Bopp Kàddu gi ak Xabaar bi",
+        rule: "Kàddu bu tambali ci tur (Jumlah Ismiyyah) am na ñaari pàcc: <b>Mubtada'</b> (bopp kàddu gi, am الـ te am ـُ) ak <b>Khabar</b> (xabaar bi, amul الـ te am ـٌ).",
+        examples: [
+          { ar: "الْعِلْمُ نُورٌ", wo: "Xam-xam leer la → الْعِلْمُ (Mubtada' ـُ) + نُورٌ (Khabar ـٌ)." },
+          { ar: "اللَّهُ غَفُورٌ", wo: "Yàlla ku jéggale la → اللَّهُ (Mubtada' ـُ) + غَفُورٌ (Khabar ـٌ)." }
+        ]
+      },
+      {
